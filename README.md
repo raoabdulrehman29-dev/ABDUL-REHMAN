@@ -10,10 +10,5 @@ Frontend: React, JavaScript, HTML, CSS
 Foundations: C++, data structures
 Tools: Git, GitHub
 
-## Featured projects
-- [Project 1](link): one line on what it does and the stack
-- [Project 2](link): one line on what it does and the stack
-- [Project 3](link): one line on what it does and the stack
-
 ## Contact
-LinkedIn: [link] | Email: [email]
+LinkedIn: https://www.linkedin.com/in/abdul-rehmancs/ | Email: raoabdulrehman29@gmail.com
